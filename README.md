@@ -10,11 +10,11 @@
 
 ### POST /estudiantes — Registro de estudiante
 <!-- Pega aquí tu captura del POST con respuesta 201 -->
-![POST Evidencia](evidencias/post_estudiante.png)
+![POST Evidencia](evidencia-1.png)
 
 ### GET /estudiantes — Consulta de estudiantes
 <!-- Pega aquí tu captura del GET con la lista de estudiantes -->
-![GET Evidencia](evidencias/get_estudiantes.png)
+![GET Evidencia](evidencia-2.png)
 
 ---
 
